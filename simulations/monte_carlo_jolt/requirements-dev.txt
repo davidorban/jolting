@@ -1,0 +1,2 @@
+# Test-only dependency. The simulation itself needs requirements.txt.
+pytest>=7.0

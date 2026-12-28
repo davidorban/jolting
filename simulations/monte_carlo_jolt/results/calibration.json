@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "generated_by": "simulations/monte_carlo_jolt/calibrate.py",
+  "data": "synthetic series from mcjolt.generator; no real data",
+  "detector": {
+    "derivatives": "estimate_derivatives(method='savgol'), default window and polyorder",
+    "decision": "detect_jolt_hybrid, default weights and thresholds",
+    "final_threshold": 0.6,
+    "peak_norm_factor": 15.0,
+    "duration_norm_multiplier": 2.0,
+    "min_duration": 2
+  },
+  "base_seed": 42,
+  "n_draws": 200,
+  "regime_params": {
+    "exponential": {
+      "growth_rate": 2.0
+    },
+    "logistic": {
+      "growth_rate": 10.0,
+      "capacity": 1.0,
+      "midpoint": 0.5
+    },
+    "jolt": {
+      "base_rate": 2.0,
+      "jolt_magnitude": 10.0,
+      "jolt_time": 0.5,
+      "jolt_width": 0.02
+    }
+  },
+  "library_versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "grid": [
+    {
+      "regime": "exponential",
+      "n_points": 12,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 12,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 12,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 24,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 24,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 48,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 2,
+      "detection_rate": 0.01,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "exponential",
+      "n_points": 48,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 2,
+      "detection_rate": 0.01,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 12,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 12,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 12,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 24,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 1,
+      "detection_rate": 0.005,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 24,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 1,
+      "detection_rate": 0.005,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 48,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 4,
+      "detection_rate": 0.02,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "logistic",
+      "n_points": 48,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 4,
+      "detection_rate": 0.02,
+      "is_false_positive_rate": true
+    },
+    {
+      "regime": "jolt",
+      "n_points": 12,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 12,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 12,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 24,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 24,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 48,
+      "noise_std": 0.05,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    },
+    {
+      "regime": "jolt",
+      "n_points": 48,
+      "noise_std": 0.1,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0,
+      "is_false_positive_rate": false
+    }
+  ],
+  "jolt_magnitude_sweep": [
+    {
+      "jolt_magnitude": 0.5,
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 2.0,
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 5.0,
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0
+    },
+    {
+      "jolt_magnitude": 10.0,
+      "n_points": 24,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0
+    },
+    {
+      "jolt_magnitude": 0.5,
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 7,
+      "detection_rate": 0.035
+    },
+    {
+      "jolt_magnitude": 2.0,
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 5.0,
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 10.0,
+      "n_points": 48,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0
+    },
+    {
+      "jolt_magnitude": 0.5,
+      "n_points": 100,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 145,
+      "detection_rate": 0.725
+    },
+    {
+      "jolt_magnitude": 2.0,
+      "n_points": 100,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 5.0,
+      "n_points": 100,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 0,
+      "detection_rate": 0.0
+    },
+    {
+      "jolt_magnitude": 10.0,
+      "n_points": 100,
+      "noise_std": 0.01,
+      "n_draws": 200,
+      "detections": 200,
+      "detection_rate": 1.0
+    }
+  ]
+}
